@@ -9,13 +9,10 @@ Friture displays audio data as a scope, a sprectrum analyzer, or with a rolling 
 
 Friture is written in python for its ease of use. It uses the following modules :
 
-- pyaudio for cross-platform audio capture,
-
-- numpy for numeric processing on the audio data,
-
-- PyQt4 for the GUI (graphical user interface),
-
-- PyQwt for the plot widgets.
+* Pyaudio for cross-platform audio capture,
+* Numpy for numeric processing on the audio data,
+* PyQt4 for the GUI (graphical user interface),
+* PyQwt for the plot widgets.
 
 Some [[Technical notes]] are available about details on the code.
 The widgets used for audio analysis are described in the [[Audio visualizations]] page.

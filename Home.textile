@@ -2,4 +2,4 @@ Friture is a program designed to analyze audio input in real-time.
 
 It displays audio data as a scope, a sprectrum analyzer, or with a rolling 2D spectrogram.
 
-"link":technical_notes
+"link":friture/technical-notes

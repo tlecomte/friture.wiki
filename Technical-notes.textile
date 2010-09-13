@@ -1,1 +1,12 @@
-Writing such a real-time application is not completely _straightforward_.
+Here are some technical details about the programmation of friture.
+
+The current code is based on multiple processes : one gets the data from the soundcard, sends to the second for processing, which in turn sends to the third for display. It has been noticed that it is overcomplicated and introduces too many synchronization issues.
+Instead a code based on a single timer is being written. Now there is one critical parameter : the period of that timer.
+Several time constraints are in action for that timer :
+
+1) The display should be as smooth as possible. Quantitatively, the various audio widgets should update every 20 ms or less (so a frequency of 50Hz and faster). For now, this is precisely set as the time needed to acquire 1024 samples at 44100 samples per second, which is 23,22 ms.
+Actually, a better setting would be to choose the vertical syncing period of the display. This is to be investigated.
+
+2) The length of the FFT, which defines the number of points in the computed spectra, defines another time constant, which is the length N of the FFT times the sampling rate, 44100 samples per second. The longer the FFT is, the slower it gets refreshed. Also note that for algorithmic performance reasons, the FFT is best done on power-of-two lengths. So for the above setting (1024 samples per timer period), we can draw eight spectra at 128 points, four at 256 points, two at 512 points, one at 1024 points, and for higher numbers of points several ticks of the timer are nedded.
+
+3) The size of the rolling spectrogram window, in pixels, and the time dT associated with it, defines a time per pixel constraint. It means we should roll the window by one pixel every dT, by using the spectra which are available at that time.

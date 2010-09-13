@@ -1,15 +1,23 @@
 h3. Problems to solve:
 
-* Performance: current multiprocess design is inefficient. Soon-to-be-committed timer-based redesign is much more appropriate, but still shows an unsatisfying large CPU usage coming from python and Xorg (on Linux).
+* Performance: on Linux (at least), there is an unsatisfying large CPU usage coming from python and Xorg to be investigated,
+* Correctness : there is an unwanted delay (a few ms to a couple of seconds) between audio input and display,
+This seems related to pulseaudio:
+http://forum.skype.com/index.php?s=7609fb1fac9ee65573e0ceb92562c481&showtopic=237601&st=0&p=1059071&#entry1059071
+https://bugzilla.redhat.com/show_bug.cgi?id=444388
 
 h3. Features:
 
 * Long-run level widget,
-* Pointers, rulers and other features from Qwt to enable.
+* Pointers, rulers and other features from Qwt to enable,
+* Overlapping FFT windows for smoother displays at high FFT window lengths,
+* Constant-Q-transform for logarithmic frequency scales,
+* Peak display in the spectrum widgets (we can pobably reuse the algorithm from the level widget),
+* Find an elegant GUI strategy to customize the window with the widgets the user needs.
 
 h3. Distribution issues:
 
-* Investigate the way to distribute Friture on Windows, especially as far as dependencies are concerned.
+* Investigate the way to distribute Friture on Windows and MacOS, especially as far as dependencies are concerned (involves py2exe and py2app respectively).
 
 h3. Wiki:
 

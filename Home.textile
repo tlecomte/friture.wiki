@@ -14,3 +14,4 @@ Friture is written in python for its ease of use. It uses the following modules 
 
 Some [[Technical notes]] are available about details on the code.
 The widgets used for audio analysis are described in the [[Audio visualizations]] page.
+Notes about the Fourier transform and other transforms appropriate to audio processing are written in the [[Frequency analysis]] page.

@@ -12,4 +12,4 @@ Friture is written in python for its ease of use. It uses the following modules 
 
 - PyQwt for the plot widgets.
 
-Some "technical notes":[[technical-notes]] are available about details on the code.
+Some [[technical-notes]] are available about details on the code.

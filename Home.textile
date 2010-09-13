@@ -13,3 +13,4 @@ Friture is written in python for its ease of use. It uses the following modules 
 - PyQwt for the plot widgets.
 
 Some [[Technical notes]] are available about details on the code.
+The widgets used for audio analysis are described in the [[Audio visualizations]] page.

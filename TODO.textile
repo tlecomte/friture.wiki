@@ -12,7 +12,6 @@ h3. Features:
 * Pointers, rulers and other features from Qwt to enable,
 * Overlapping FFT windows for smoother displays at high FFT window lengths,
 * Constant-Q-transform for logarithmic frequency scales,
-* Peak display in the spectrum widgets (we can pobably reuse the algorithm from the level widget),
 * Find an elegant GUI strategy to customize the window with the widgets the user needs.
 
 h3. Distribution issues:

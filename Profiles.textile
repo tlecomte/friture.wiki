@@ -1,0 +1,44 @@
+Here is a copy of a python profile from 2009/11/15 snapshot, running on Windows:
+
+<pre>
+Sun Nov 15 23:53:19 2009    friture.cprof
+
+         2714121 function calls in 470.227 CPU seconds
+
+   Ordered by: internal time
+   List reduced from 134 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1  395.406  395.406  470.451  470.451 {built-in method exec_}
+    45137    8.235    0.000   14.190    0.000 {drawCanvas}
+    30078    6.008    0.000    6.008    0.000 {numpy.fft.fftpack_lite.rfftf}
+    39642    5.417    0.000    5.417    0.000 {built-in method drawPixmap}
+    15040    4.941    0.000   31.349    0.002 friture.py:260(display_timer_slot)
+    15040    4.457    0.000   23.992    0.002 friture.py:299(spectrogram_timer_slot)
+    15039    4.185    0.000    4.251    0.000 spectplot.py:111(compute_peaks)
+    30078    4.037    0.000   13.853    0.000 audioproc.py:23(analyzelive)
+    30080    3.892    0.000    5.862    0.000 friture.py:316(update_buffer)
+    45117    2.968    0.000    2.968    0.000 {numpy.lib._compiled_base.interp}
+    24597    2.249    0.000    4.291    0.000 qsynthmeter.py:167(paintEvent)
+    15039    1.957    0.000    6.207    0.000 friture.py:377(levels)
+    45133    1.932    0.000    2.344    0.000 function_base.py:35(linspace)
+    75196    1.518    0.000    1.518    0.000 {built-in method canvas}
+    75201    1.228    0.000    1.228    0.000 {method 'max' of 'numpy.ndarray' objects}
+    30078    1.123    0.000    1.976    0.000 qsynthmeter.py:119(refresh)
+    45117    0.948    0.000    0.948    0.000 {method 'astype' of 'numpy.ndarray' objects}
+    15039    0.708    0.000    2.891    0.000 timeplot.py:51(setdata)
+    15039    0.706    0.000    7.877    0.001 spectplot.py:84(setdata)
+    15039    0.697    0.000    3.754    0.000 audiodata.py:163(finish_line)
+</pre>
+
+Ideas to improve this :
+* use decimation when possible to reduce the time needed by "{numpy.fft.fftpack_lite.rfftf}"
+* cache the canvas pointer to remove "{built-in method canvas}"
+* cache the frequency scale to remove "function_base.py:35(linspace)"
+* investigate the time spent in "friture.py:316(update_buffer)" by splitting in more functions
+* do the log10 conversion on the spectrum after interpolation, which often reduces the number
+of points in the spectrum, would probably reduce "friture.py:260(display_timer_slot)" and
+"friture.py:299(spectrogram_timer_slot)"
+* split other calls to see more precisely where the cost comes from
+
+Note: on other platforms, the profile's most offenders may be different

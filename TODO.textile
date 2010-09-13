@@ -1,15 +1,15 @@
 Problems to solve:
-- Performance: current multiprocess design is inefficient. Soon-to-be-committed timer-based redesign is much more appropriate, but still shows an unsatisfying large CPU usage coming from python and Xorg (on Linux).
+* Performance: current multiprocess design is inefficient. Soon-to-be-committed timer-based redesign is much more appropriate, but still shows an unsatisfying large CPU usage coming from python and Xorg (on Linux).
 
 Features:
-- Long-run level widget,
-- Pointers, rulers and other features from Qwt to enable.
+* Long-run level widget,
+* Pointers, rulers and other features from Qwt to enable.
 
 Distribution issues:
-- Investigate the way to distribute Friture on Windows, especially as far as dependencies are concerned.
+* Investigate the way to distribute Friture on Windows, especially as far as dependencies are concerned.
 
 Wiki:
-- Add screenshots.
+* Add screenshots.
 
 "Marketing":
-- Publish announcements for audio related communities.
+* Publish announcements for audio related communities.

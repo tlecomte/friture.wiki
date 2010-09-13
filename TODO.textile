@@ -7,3 +7,9 @@ Features:
 
 Distribution issues:
 - Investigate the way to distribute Friture on Windows, especially as far as dependencies are concerned.
+
+Wiki:
+- Add screenshots.
+
+"Marketing":
+- Publish announcements for audio related communities.

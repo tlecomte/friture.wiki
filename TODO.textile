@@ -15,6 +15,6 @@ h2. Wiki:
 
 * Add screenshots.
 
-h2. "Marketing":
+h2. Marketing:
 
 * Publish announcements for audio related communities.

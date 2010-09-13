@@ -3,11 +3,11 @@ Download, install and try Friture on Windows "here":http://github.com/tlecomte/f
 
 Friture is a program designed to analyze audio input in real-time.
 
-Friture displays audio data as a scope, a sprectrum analyzer, or with a rolling 2D spectrogram.
+Friture displays audio data as a scope, a spectrum analyzer, or with a rolling 2D spectrogram.
 
 <a href="http://www.flickr.com/photos/41584197@N03/4442533195/" title="Friture screen de timothee.lecomte, sur Flickr"><img src="http://farm3.static.flickr.com/2787/4442533195_b91f244028.jpg" width="500" height="342" alt="Friture screen" /></a>
 
-Friture is written in python for its ease of use. It uses the following modules :
+Friture is written in Python. It uses the following modules :
 
 * "Pyaudio":http://people.csail.mit.edu/hubert/pyaudio/ and "PortAudio":http://www.portaudio.com/ for cross-platform audio capture,
 * "Numpy":http://numpy.scipy.org/ for numeric processing on the audio data,

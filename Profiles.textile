@@ -42,38 +42,3 @@ of points in the spectrum, would probably reduce "friture.py:260(display_timer_s
 * split other calls to see more precisely where the cost comes from
 
 Note: on other platforms, the profile's most offenders may be different
-
-Now here is a copy of a python profile from 2009/11/17 snapshot, running on MacOS X Leopard:
-
-<pre>
-Tue Nov 17 08:54:57 2009    friture.cprof
-
-         412295 function calls in 53.961 CPU seconds
-
-   Ordered by: internal time
-   List reduced from 127 to 20 due to restriction <20>
-
-   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
-        1   37.668   37.668   53.970   53.970 {built-in method exec_}
-     6257    5.562    0.001    5.562    0.001 {built-in method drawPixmap}
-     6912    2.335    0.000    7.686    0.001 {drawCanvas}
-     4822    0.625    0.000    1.801    0.000 audioproc.py:28(analyzelive)
-     2084    0.608    0.000    0.610    0.000 spectplot.py:119(compute_peaks)
-     4822    0.563    0.000    0.563    0.000 {numpy.fft.fftpack_lite.rfftf}
-     4823    0.539    0.000    0.680    0.000 friture.py:293(update_buffer)
-    11075    0.478    0.000    0.478    0.000 {built-in method canvas}
-     2738    0.472    0.000    2.922    0.001 friture.py:275(spectrogram_timer_slot)
-     7560    0.361    0.000    0.361    0.000 {method 'astype' of 'numpy.ndarray' objects}
-     2084    0.346    0.000    1.030    0.000 friture.py:354(levels)
-     6906    0.328    0.000    0.328    0.000 {numpy.lib._compiled_base.interp}
-     3517    0.261    0.000    1.000    0.000 qsynthmeter.py:167(paintEvent)
-     2084    0.240    0.000    2.095    0.001 friture.py:385(spectrum)
-     5476    0.205    0.000    0.205    0.000 {built-in method drawImage}
-     2084    0.194    0.000    0.930    0.000 friture.py:367(scope)
-    10424    0.183    0.000    0.183    0.000 {method 'max' of 'numpy.ndarray' objects}
-     7070    0.181    0.000    0.181    0.000 {built-in method drawLine}
-     4168    0.171    0.000    0.320    0.000 qsynthmeter.py:119(refresh)
-     3518    0.159    0.000    0.159    0.000 {built-in method fillRect}
-</pre>
-
-In this profile drawCanvas and drawPixmap take much more time than the rest. Why ?

@@ -1,1 +1,3 @@
-Welcome to the friture wiki!
+Friture is a program designed to analyze audio input in realtime.
+
+It displays audio data as a scope, a sprectrum analyzer, or with a rolling 2D spectrogram.

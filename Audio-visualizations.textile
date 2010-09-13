@@ -1,0 +1,20 @@
+The purpose of Friture is to display audio data in a way that is easy to interpret to make adjustments in the preprocessing. This is achieved by providing a set of widgets to visualize audio data. Descriptions of these widgets follow :
+
+- Level widget :
+The level widget displays RMS power and peak power in dBFS (dB Full Scale). It is refreshed approximately every 20 ms.
+
+- Scope widget :
+The scope widget displays audio data versus time, for chunks of approximately 20 ms. It is refreshed approximately every 20 ms.
+
+- Spectrum widget :
+The spectrum widget displays audio data versus frequency. The refresh time is fixed by the window length of the Fourier transform. For 1024 points at a sampling rate of 44100 Hz, the refresh time is 1024/44100 = 23.2 ms.
+
+- Rolling spectrogram widget :
+The rolling spectrogram widget displays audio data versus both frequency and time, in a rolling-against-time fashion. The refresh time is limited by the window length of the Fourier transform, as for the spectrum widget, and also by the time resolution of the widget, which is fixed by the width of the widget in pixels and the total time scale to be displayed.
+
+Additionally, the following widget is going to be implemented later :
+- Rolling waveform widget :
+The rolling waveform widget is similar to the usual waveform display in audio edition software, like audacity. It is synchronized with the rolling spectrogram widget.
+
+- Long-time level widget :
+The long-time level widget displays power versus time, for long time scales. The purpose of this widget is to determine if the average level has changed over time.

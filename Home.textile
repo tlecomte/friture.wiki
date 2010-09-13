@@ -5,7 +5,7 @@ Friture is a program designed to analyze audio input in real-time.
 
 Friture displays audio data as a scope, a sprectrum analyzer, or with a rolling 2D spectrogram.
 
-<a href="http://www.flickr.com/photos/41584197@N03/3832487423/" title="Friture screen de timothee.lecomte, sur Flickr"><img src="http://farm4.static.flickr.com/3435/3832487423_3f90c14dca.jpg" width="500" height="307" alt="Friture screen" /></a>
+<a href="http://www.flickr.com/photos/41584197@N03/4442533195/" title="Friture screen de timothee.lecomte, sur Flickr"><img src="http://farm3.static.flickr.com/2787/4442533195_b91f244028.jpg" width="500" height="342" alt="Friture screen" /></a>
 
 Friture is written in python for its ease of use. It uses the following modules :
 

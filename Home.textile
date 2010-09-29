@@ -1,4 +1,4 @@
-h2. [[Download Friture|http://github.com/tlecomte/friture/downloads]]
+[[Download Friture|http://github.com/tlecomte/friture/downloads]]
 
 Friture is a program designed to analyze audio input in real-time.
 

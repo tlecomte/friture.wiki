@@ -1,5 +1,4 @@
-h1. New (2010/03/15) !
-Download, install and try Friture on Windows "here":http://github.com/tlecomte/friture/downloads !
+h1. [[Download Friture|http://github.com/tlecomte/friture/downloads]]
 
 Friture is a program designed to analyze audio input in real-time.
 

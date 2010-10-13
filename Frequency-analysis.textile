@@ -1,3 +1,5 @@
+We describe here the various approaches for frequency analysis.
+
 h2. FFT
 
 The most "basic" tool for frequency analysis is the Fourier transform. It describes a chunk of time-domain data as frequency-domain components. Those components are complex numbers, which can be seen as two quadratures, or amplitude and phase. Usually the spectral power is displayed, that is the square of the amplitude. The frequency scale is linear in the Fourier transform. Programming a Fourier transform is very efficient thanks to the Fast Fourier Transform (FFT) algorithm.

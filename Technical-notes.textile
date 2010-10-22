@@ -22,3 +22,11 @@ Ideally, it should to be set to the vertical syncing period of the display.
 h1. Current design
 
 The current scheme is based on multiple timers. with distinct period constraints. First timer has a period of 20 ms (50 Hz) for smooth display update of the levels, scope and 1D spectrum widgets. The other timers have a period that is fixed by the display constraints of their associated widget. Currently, the rolling spectrogram widget uses such a custom timer. Its period is the time associated to one column of the rolling spectrogram. All timers first fetch the available data from the audio input, then pass the data to a circular audio buffer, and finally update their associated widget with the data contained in this audio buffer.
+
+h1. TODO
+
+See the following page : [[TODO]]
+
+h1. Profiling
+
+To optimize Friture code and make it suitable for run-time audio analysis with a reasonably powerful computer, profiling is essential. It has helped a lot writing efficient pieces like the rolling spectrogram, whose logic almost never appears in the profiles now. See the following page for more info : [[Profiles]]

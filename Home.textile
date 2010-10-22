@@ -10,9 +10,3 @@ On this site, you can read:
 * [[Technical notes]] about details on the Friture code,
 * Descriptions of the [[Audio visualizations]], the widgets used in Friture for audio analysis,
 * Notes about the Fourier transform and other transforms appropriate to audio [[Frequency analysis]].
-
-Friture is written in Python. The following modules are used:
-* "Pyaudio":http://people.csail.mit.edu/hubert/pyaudio/ and "PortAudio":http://www.portaudio.com/ for cross-platform audio capture,
-* "Numpy":http://numpy.scipy.org/ for numeric processing on the audio data,
-* "PyQt4":http://www.riverbankcomputing.co.uk/ and "Qt4":http://qt.nokia.com/ for the GUI (graphical user interface),
-* "PyQwt":http://pyqwt.sourceforge.net/ and "Qwt":http://qwt.sourceforge.net/ for the plot widgets.

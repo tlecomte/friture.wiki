@@ -1,4 +1,10 @@
-Here are some technical details about Friture's code.
+Friture is written in "Python":http://www.python.org. The following modules are used:
+* "Pyaudio":http://people.csail.mit.edu/hubert/pyaudio/ and "PortAudio":http://www.portaudio.com/ for cross-platform audio capture,
+* "Numpy":http://numpy.scipy.org/ and "Scipy":http://www.scipy.org/ for digital processing on the audio data,
+* "PyQt4":http://www.riverbankcomputing.co.uk/ and "Qt4":http://qt.nokia.com/ for the graphical user interface,
+* "PyQwt":http://pyqwt.sourceforge.net/ and "Qwt":http://qwt.sourceforge.net/ for the plot widgets.
+
+Here are some technical details about Friture's design:
 
 h1. Initial design
 

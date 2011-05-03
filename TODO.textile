@@ -8,6 +8,7 @@ This seems related to pulseaudio:
 "http://thread.gmane.org/gmane.comp.audio.pulseaudio.general/4537":http://thread.gmane.org/gmane.comp.audio.pulseaudio.general/4537
 * Performance : the device info from portaudio reports a low input latency (max 46 ms), but after opening the stream, it is reported to be 139 ms. Why ?
 * Performance : when there is no input, audio data goes to 0., and log spectrum goes to -Inf, which seems to slow down computations enormously.
+* Performance : investigate using Cython to integrate Qt and numpy arrays on certain operations that involves looping, which is slow with the current PyQt wrapper (example : the histograms for spectrum) - source = "http://groups.google.com/group/cython-users/browse_thread/thread/458ac77fcb5396b5/94bf579351a54933?lnk=gst&q=qt#94bf579351a54933":http://groups.google.com/group/cython-users/browse_thread/thread/458ac77fcb5396b5/94bf579351a54933?lnk=gst&q=qt#94bf579351a54933
 
 h3. Features:
 

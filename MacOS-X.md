@@ -14,6 +14,5 @@ The PyPI contains packages for Pyaudio, PyOpenGL, psutil:
 
 `pip install psutil`
 
-
-
-
+Finally, Friture can be installed from PyPI too (or directly from source if you wish):
+`pip install friture`

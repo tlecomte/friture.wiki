@@ -77,7 +77,7 @@ You can stop the error message by removing the bluez-alsa package.
 
     sudo apt-get remove bluez-alsa
 
-### Notes for working getting microphone inputs working on an older Linux computer
+### Notes on getting microphone inputs to work on an old Linux computer
 
 I have found getting a high quality microphone working with a Linux computer an aggravating activity.  The aggravation is it is really hard to set up the sound pathway and it is really hard to test parts of the pathway. 
 

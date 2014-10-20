@@ -1,4 +1,4 @@
-Here are some steps required to run Friture on MacOS X. The commands are to be entered in a terminal, provided that you have a working installation of [Homebrew](http://mxcl.github.com/homebrew/) (a package manager for MacOS X), and [pip](www.pip-installer.org) (a Python package manager).
+Here are some steps required to run Friture on MacOS X. The commands are to be entered in a terminal, provided that you have a working installation of [Homebrew](http://brew.sh/#install) (a package manager for MacOS X), and [pip](https://pip.pypa.io/en/latest/installing.html) (a Python package manager).
 
 Homebrew can install Qt, PyQt, Qwt, PyQwt and Portaudio:
 

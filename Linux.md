@@ -16,7 +16,7 @@ Create a subdirectory for friture and copy the friture tar.gz file into it.
 
 Check your python version. Most Linuxes have some version around 2.6
 
-    python -v
+    python -V
 
 You can try running Friture. Typically friture will try and load a
 library that your computer does not have. Most of getting friture

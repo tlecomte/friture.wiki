@@ -1,19 +1,7 @@
-Here are some steps required to run Friture on MacOS X. The commands are to be entered in a terminal, provided that you have a working installation of [Homebrew](http://brew.sh/#install) (a package manager for MacOS X), and [pip](https://pip.pypa.io/en/latest/installing.html) (a Python package manager).
+MacOS builds are available on the (Releases)[https://github.com/tlecomte/friture/releases] page.
 
-Homebrew can install Qt, PyQt, Qwt, PyQwt and Portaudio:
+Please note that they are not tested because the development team does not have access to any mac hardware. They probably have small or big issues. Your (feedwack)[https://github.com/tlecomte/friture/issues] is appreciated!
 
-`brew install pyqwt`
+## Building from source
 
-`brew install portaudio`
-
-pip can install Pyaudio, PyOpenGL and psutil from [PyPI (the Python Package Index)](http://pypi.python.org):
-
-`pip install pyaudio`
-
-`pip install PyOpenGL`
-
-`pip install psutil`
-
-Finally, Friture can be installed with pip too (or directly from source if you wish):
-
-`pip install friture`
+To build from source, follow the steps defined in the (automated build definition)[https://github.com/tlecomte/friture/blob/master/.travis.yml]. The commands are to be entered in a terminal, provided that you have a working installation of [Homebrew](http://brew.sh/#install) (a package manager for MacOS X).
